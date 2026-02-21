@@ -1,0 +1,1 @@
+# single_journal_system
